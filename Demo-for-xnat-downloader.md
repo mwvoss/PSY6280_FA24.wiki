@@ -26,5 +26,48 @@ Fortunately, the `xnat_downloader` tool both downloads data from our xnat storag
         "func-bold_task-taskswitch":"func-bold_task-flanker" 
 	              }
 }
+```
+Usage notes:
+* The project field can be found in the xnat gui at the MRRF website
+* the subjects field is a list of subjects as they are named in your subject list on xnat
+* the sub_dict field is a key-value pair where you can link the original name with a new name you want for the image when stored, with format of old:new
+* the scan_dict field is a key-value pair for scan names as stored on xnat and how you want to store the file
 
+3. Create a shell script that you can use to run `xnat_downloader` from a place that you have access to the code. Here is an example template for usage with a singularity container:
+```
+#!/usr/bin/env bash
+#$ -pe smp 8
+#$ -q all.q
+#$ -m bea
+#$ -M HAWKID@uiowa.edu
+#$ -e /Shared/logDirectory
+OMP_NUM_THREADS=10
+singularity run --cleanenv -B /Shared/DirectoryRoot/:/out \
+        /Shared/SingularityContainerLocation/xnat_downloader-v0.2.8.sif \
+        -i /Shared/ConfigFileLocations/Project_download_config.json \
+        -c /Users/HAWKID/xnat_pass_config.json
+
+
+# DirectoryRoot should be a folder that exists
+```
+
+Here is the template filled out for downloading participants listed in the config file above:
+```
+#!/usr/bin/env bash
+#$ -pe smp 8
+#$ -q all.q
+#$ -m bea
+#$ -M mwvoss@uiowa.edu
+#$ -e /Shared//vosslabhpc/Projects/CourseData/xnat_downloader_demo
+
+OMP_NUM_THREADS=10
+singularity run --cleanenv -B /Shared/vosslabhpc/Projects/CourseData/xnat_downloader_demo/bids:/out \
+        /Shared/vosslabhpc/UniversalSoftware/SingularityContainers/xnat_downloader-v0.2.8.sif \
+        -i /Shared/vosslabhpc/Projects/CourseData/xnat_downloader_demo/download_config.json
+```
+
+Usage notes:
+* when running this script (stored as a `.sh` shell script) you will be prompted for your xnat user name and password. You will only be prompted once for one call of the config file. However, if you want this script to be able to run automatically without user interaction, you use an additional -c flag for a user/password configuration file. This would require storing your username and password so you should think about feasibility of this information to stay safe. Example format for the user config file:
+```
+{"password": "PASSWORD", "user": "HAWKID", "server": "https://rpacs.iibi.uiowa.edu/xnat"}
 ```
