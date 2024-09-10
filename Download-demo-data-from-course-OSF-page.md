@@ -2,10 +2,16 @@
 https://fastx.divms.uiowa.edu:3443/  <br/>
 <br/>
 
-**Open terminal and move to your fmriLab folder**:<br/>
-*  open your terminal application 
-*  at the prompt, move to the bids directory in the terminal by typing `cd ~/fmriLab/`
-*  copy/paste the following to download the data: `wget -O flankerData_n4.tar.gz https://osf.io/tmq64/download/`
-*  unpack the download by copy/pasting this in your terminal: `tar -zxvf flankerData_n4.tar.gz`
-*  type `ls` and you should now see you have a new folder named: `flankerData_n4`
-*  the contents of this folder include four sub-folders for subjects sub-001, sub-002, sub-003, sub-004 <br/>
+**First prep step**, make a folder for holding data for our class: <br/>
+*  Open your terminal by clicking on the icon showing a little black screen
+*  Type `pwd`. Where are you in the computer filesystem?
+*  Type `ls`. What other files are here? 
+*  To make a new folder using the terminal type `mkdir fmrilab`
+
+
+**Second prep step**, download demo images: <br/>
+*  Copy/paste `wget -O lab01_images.tar.gz https://osf.io/bprq5/download/`
+*  Use commands introduced above to see what was downloaded
+*  To unpack the download copy/paste `tar -xvf lab01_images.tar.gz`
+*  Move yourself into the folder with data by typing `cd osfshare`
+<br/>
