@@ -1,0 +1,1 @@
+The `xnat_downloader` tool allows us to use code to download MRI data from the storage space that MRRF sends our data to (called [XNAT](https://www.xnat.org/about/#:~:text=XNAT%20is%20an%20open%2Dsource,extended%20uses%20continue%20to%20evolve.)
