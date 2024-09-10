@@ -10,8 +10,13 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 
 
 **Second prep step**, download demo images: <br/>
-*  Copy/paste `wget -O lab01_images.tar.gz https://osf.io/bprq5/download/`
+*  Copy/paste `wget -O ReconDemo.tar.gz https://osf.io/2n9wk/download`
 *  Use commands introduced above to see what was downloaded
-*  To unpack the download copy/paste `tar -xvf lab01_images.tar.gz`
-*  Move yourself into the folder with data by typing `cd osfshare`
+*  To unpack the download copy/paste `tar -xvf ReconDemo.tar.gz`
+*  Move yourself into the folder with data by typing `cd ReconDemo`
+*  Let's compare what is in the folders we've downloaded using the GUI file browser and the terminal
 <br/>
+
+
+
+
