@@ -7,6 +7,7 @@ Welcome to the PSY6280_FA24 wiki!
 
 # Access data: 
 * Demo for using xnat_downloader ([link](https://github.com/mwvoss/PSY6280_FA24/wiki/Demo-for-xnat-downloader))
+* Demo for using dcm2niix ([link](REPLACE LINK))
 * Download data for reconstruction demo and practice ([link](https://github.com/mwvoss/PSY6280_FA24/wiki/Download-demo-data-from-course-OSF-page))
 
 <br>
