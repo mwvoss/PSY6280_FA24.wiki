@@ -35,7 +35,7 @@ Usage notes:
 * the sub_dict field is a key-value pair where you can link the original name with a new name you want for the image when stored, with format of old:new
 * the scan_dict field is a key-value pair for scan names as stored on xnat and how you want to store the file
 
-**3. Create a shell script that you can use to run `xnat_downloader` from a place that you have access to the code. **Here is an example template for usage with a singularity container:
+**3. Create a shell script that you can use to run `xnat_downloader` from a place that you have access to the code.** Here is an example template for usage with a singularity container:
 ```
 #!/usr/bin/env bash
 #$ -pe smp 8
