@@ -8,9 +8,9 @@ We don't typically look at the raw form of the header data. Rather it's common t
 
 Fortunately, the `xnat_downloader` tool both downloads data from our xnat storage space AND reconstructs it with dcm2niix. Here are steps for using `xnat_downloader`:
 
-1. Obtain access to an executable source of `xnat_downloader`. In our lab we use a singularity container, which is like a mini virtual machine stored on our server. We store the container in a folder that contains all the singularity containers our lab uses, for example the path is `/Volumes/vosslabhpc/UniversalSoftware/SingularityContainers/xnat_downloader-v0.2.8.sif`. 
+**1. Obtain access to an executable source of `xnat_downloader`. **In our lab we use a singularity container, which is like a mini virtual machine stored on our server. We store the container in a folder that contains all the singularity containers our lab uses, for example the path is `/Volumes/vosslabhpc/UniversalSoftware/SingularityContainers/xnat_downloader-v0.2.8.sif`. 
 
-2. Create a `config` file that will be your input to `xnat_downloader` and store this as a `.json` file. Here are example contents of a config file: 
+**2. Create a `config` file that will be your input to `xnat_downloader` and store this as a `.json` file.** Here are example contents of a config file: 
 ```{
 	"server": "https://rpacs.iibi.uiowa.edu/xnat",
 	"destination": "/out",
@@ -33,7 +33,7 @@ Usage notes:
 * the sub_dict field is a key-value pair where you can link the original name with a new name you want for the image when stored, with format of old:new
 * the scan_dict field is a key-value pair for scan names as stored on xnat and how you want to store the file
 
-3. Create a shell script that you can use to run `xnat_downloader` from a place that you have access to the code. Here is an example template for usage with a singularity container:
+**3. Create a shell script that you can use to run `xnat_downloader` from a place that you have access to the code. **Here is an example template for usage with a singularity container:
 ```
 #!/usr/bin/env bash
 #$ -pe smp 8
