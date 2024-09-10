@@ -17,6 +17,25 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 *  Let's compare what is in the folders we've downloaded using the GUI file browser and the terminal
 <br/>
 
+Now we are ready to practice with `dcm2niix`!
+
+Refer to usage notes [here](https://github.com/rordenlab/dcm2niix)
+
+
+Base usage example:
+```
+dcm2niix /path/to/dicom/folder
+```
+
+Exercise 1: What would this look like for our data?
+
+
+Exercise 2: How can we modify the command line arguments so that the reconstructed data goes to our `anat_T1w` folder?
+
+
+Exercise 3: How can we modify the call so that we get a "bids sidecar" .json file and our filename is output as protocol_participantID
+
+
 
 
 
