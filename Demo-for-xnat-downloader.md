@@ -8,7 +8,7 @@ We don't typically look at the raw form of the header data. Rather it's common t
 
 Fortunately, the `xnat_downloader` tool both downloads data from our xnat storage space AND reconstructs it with dcm2niix. Here are steps for using `xnat_downloader`:
 
-**1. Obtain access to an executable source of `xnat_downloader`. ** 
+**1. Obtain access to an executable source of `xnat_downloader`.** 
 * You can download this container to your server using a bash terminal using this command: `wget -O xnat_downloader-v0.2.8.sif https://osf.io/47vs5/download`
 * For example, in our lab we use a singularity container, which is like a mini virtual machine stored on our server. We store the container in a folder that contains all the singularity containers our lab uses, for example the path is `/Volumes/vosslabhpc/UniversalSoftware/SingularityContainers/xnat_downloader-v0.2.8.sif`. 
 
