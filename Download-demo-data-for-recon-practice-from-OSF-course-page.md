@@ -41,6 +41,4 @@ Exercise 4: How can we name our filename is output as protocol_participantID
 
 Exercise 5: View the nifti image with fsleyes. Use the terminal to change directories to where the image is and type `fsleyes VOSS_CLASS_20231017.nii.gz`. You should see a T1 weighted anatomical image!
 
-<img width="1576" alt="fsleyes" src="https://github.com/user-attachments/assets/55c22a8a-af61-4149-9d0d-822e042e3a14">
-
 
