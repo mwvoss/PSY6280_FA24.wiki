@@ -28,18 +28,19 @@ dcm2niix /path/to/dicom/folder
 ```
 
 Exercise 1: What would this look like for our data?
-
+`dcm2niix DICOM/files`
 
 Exercise 2: How can we modify the command line arguments so that the reconstructed data goes to our `anat_T1w` folder?
-
+`dcm2niix -o ~/fmrilab/ReconDemo/anat_T1w DICOM/files`
 
 Exercise 3: How can we modify the call so that we get a "bids sidecar" .json file?  This will be a .json file that specifies meta data with the [BIDS naming conventions](https://bids-specification.readthedocs.io/en/stable/modality-specific-files/magnetic-resonance-imaging-data.html) for MRI data.
-
+`dcm2niix -b y -o ~/fmrilab/ReconDemo/anat_T1w DICOM/files`
 
 Exercise 4: How can we name our filename is output as protocol_participantID
-
+`cm2niix -z y -b y -f %p_%i -o ~/fmrilab/ReconDemo/anat_T1w DICOM/files`
 
 Exercise 5: View the nifti image with fsleyes. Use the terminal to change directories to where the image is and type `fsleyes VOSS_CLASS_20231017.nii.gz`. You should see a T1 weighted anatomical image!
 
+<img width="1576" alt="fsleyes" src="https://github.com/user-attachments/assets/55c22a8a-af61-4149-9d0d-822e042e3a14">
 
 
