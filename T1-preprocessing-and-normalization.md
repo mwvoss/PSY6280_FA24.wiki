@@ -11,10 +11,10 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 
 **Download our data for today**: <br/>
 *  Open the terminal
-*  Change directories from your home directory to `fmrilab` with the command: `cd fmriLab`
-*  To download data, copy/paste to the terminal [update wget command]
-*  To unpack your download copy/paste `tar -xvf ds005.tar.gz` [update]
-*  Move yourself into the folder with data by typing `cd ds005` [update]
+*  Change directories from your home directory to `fmrilab` with the command: `cd fmrilab`
+*  To download data, copy/paste to the terminal `wget -O T1w_practice.tar.gz https://osf.io/yz79v/download/`
+*  To unpack your download copy/paste `tar -xvf T1w_practice.tar.gz` 
+*  Move yourself into the folder with data by typing `cd T1w_practice` 
 <br/>
 
 
@@ -22,7 +22,8 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 * Within your MATE session, navigate to Applications -> Statistics -> RStudio
 * Within RStudio, navigate to Tools -> Install Packages -> type `fslr` into the prompt and keep `install dependencies` checked
 * As in the reading, type the following in the prompt for setup
-* NOTE! Our fsl path is different than the paper and you should type each line one at a time followed by enter.
+* TIPS! Notice our fsl path is different than the paper and you should type each line one at a time followed by enter.
+
 ```
 library(fslr)
 options(fsl.path = “/opt/fsl”)
