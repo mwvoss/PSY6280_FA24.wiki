@@ -47,7 +47,7 @@ fsl_biascorrect(file="sub-003_T1w.nii.gz",outfile="sub-003_T1w_BiasCorrect",opts
 **Step 3: Brain extraction with Bias Correction + BET** <br>
 * Code for running brain extraction and bias correction as described in the paper:
 ```
-fslbet(infile = “sub-003_T1w”,outfile = “sub-003_T1w_T1_FSL_BiasCorrect_Brain”,opts = “-B -f 0.1 -v”, # from Popescu et al.betcmd = “bet”,intern = FALSE)
+fslbet(infile="sub-003_T1w",outfile="sub-003_T1w_T1_FSL_BiasCorrect_Brain",opts = "-B -f 0.1 -v",betcmd="bet",intern=FALSE)
 ```
 * Once completed we will use `fsleyes` to open both the original and bias corrected and let's observe differences
 * Walk through parameters of `bet` to refine results
