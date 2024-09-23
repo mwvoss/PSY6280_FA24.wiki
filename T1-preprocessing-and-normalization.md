@@ -19,8 +19,9 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 
 
 **Step 1: Install `fslr` on R in fastx** <br>
-* Within your MATE session, navigate to Applications -> Statistics -> RStudio
-* Within RStudio, navigate to Tools -> Install Packages -> type `fslr` into the prompt and keep `install dependencies` checked
+* Open RStudio: Within your MATE session, navigate to Applications -> Statistics -> RStudio
+* Move to T1w_practice folder: Navigate Session -> Set Working Directory -> Choose Directory... -> Click on the T1w_practice directory you just downloaded
+* Install fslr: Within RStudio, navigate to Tools -> Install Packages -> type `fslr` into the prompt and keep `install dependencies` checked
 * As in the reading, type the following in the prompt for setup
 * TIPS! Notice our fsl path is different than the paper and you should type each line one at a time followed by enter.
 
