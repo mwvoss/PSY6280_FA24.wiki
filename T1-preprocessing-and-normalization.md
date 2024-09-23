@@ -33,26 +33,26 @@ options(fsl.outputtype = “NIFTI_GZ”)
 <br/>
 <br/>
 
-**Step 2: Bias correction** <br>
-* Code for running bias correction with fslr: copy the whole chunk into fsl:
-```
-fsl_biascorrect(file="sub-003_T1w.nii.gz",outfile="sub-003_T1w_BiasCorrect",opts="-v")
-```
-* Once completed use `fsleyes` to open both the original and bias corrected and let's observe differences
-* On own, repeat for sub-004, did they have more/less/same bias?
-</br>
-<br/>
 
-
-**Step 3: Brain extraction with Bias Correction + BET** <br>
+**Step 2: Brain extraction with Bias Correction + BET** <br>
 * Code for running brain extraction and bias correction as described in the paper:
 ```
 fslbet(infile="sub-003_T1w",outfile="sub-003_T1w_T1_FSL_BiasCorrect_Brain",opts = "-B -f 0.1 -v",betcmd="bet",intern=FALSE)
 ```
 * Once completed we will use `fsleyes` to open both the original and bias corrected and let's observe differences
+* Understand two important outputs: brain extracted image and mask file
+* Compare results for sub-003 and sub-004
 * Walk through parameters of `bet` to refine results
 <br/>
 <br/>
+
+
+**Step 3: Spatial Normalization of T1 image to a standard template** <br>
+* Discuss basics of what the goal of registration is
+* Use skills we've developed above to implement registration to MNI template as described in the paper
+<br/>
+<br/>
+
 
 
 
