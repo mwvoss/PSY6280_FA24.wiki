@@ -21,10 +21,11 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 **Step 1: Install `fslr` on R in fastx** <br>
 * Within your MATE session, navigate to Applications -> Statistics -> RStudio
 * Within RStudio, navigate to Tools -> Install Packages -> type `fslr` into the prompt and keep `install dependencies` checked
-* As in the reading, type the following in the prompt for setup:
+* As in the reading, type the following in the prompt for setup
+* NOTE! Our fsl path is different than the paper and you should type each line one at a time followed by enter.
 ```
 library(fslr)
-options(fsl.path = “/usr/local/fsl”)
+options(fsl.path = “/opt/fsl”)
 options(fsl.outputtype = “NIFTI_GZ”)
 ```
 
