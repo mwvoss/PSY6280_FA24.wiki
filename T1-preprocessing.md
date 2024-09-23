@@ -1,7 +1,7 @@
-**Spatial normalization**
+**T1 preprocessing**
 
 </br>
-The goal of this lab is to learn the basic steps of T1 image preprocessing including bias correction and brain extraction, and also learn spatial normalization for a T1 anatomical image and how to check its accuracy.
+The goal of this lab is to learn the basic steps of T1 image preprocessing including bias correction and brain extraction, and learn how to interact with T1 images via fsleyes to examine the output of these steps.
 </br>
 
 **Access FastX** through the remote login: <br>
@@ -40,18 +40,16 @@ options(fsl.outputtype = “NIFTI_GZ”)
 fslbet(infile="sub-003_T1w",outfile="sub-003_T1w_T1_FSL_BiasCorrect_Brain",opts = "-B -f 0.1 -v",betcmd="bet",intern=FALSE)
 ```
 * Once completed we will use `fsleyes` to open both the original and bias corrected and let's observe differences
-* Understand two important outputs: brain extracted image and mask file
-* Compare results for sub-003 and sub-004
-* Walk through parameters of `bet` to refine results
+* Understand how to view an image histogram to understand Figure 1 in the paper
+* Understand two important outputs: (1) brain extracted image and (2) mask file, and how to use overlays to emulate Figure 6 in the paper
+* Modify the code above to run bet and bias correction on sub-004
+* Compare results of `bet` for sub-003 and sub-004
+* Walk through parameters of `bet` to refine results when needed
 <br/>
 <br/>
 
 
-**Step 3: Spatial Normalization of T1 image to a standard template** <br>
-* Discuss basics of what the goal of registration is
-* Use skills we've developed above to implement registration to MNI template as described in the paper
-<br/>
-<br/>
+
 
 
 
