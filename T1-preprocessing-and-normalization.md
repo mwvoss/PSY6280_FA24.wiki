@@ -1,4 +1,5 @@
 **Spatial normalization**
+
 </br>
 The goal of this lab is to learn the basic steps of T1 image preprocessing including bias correction and brain extraction, and also learn spatial normalization for a T1 anatomical image and how to check its accuracy.
 </br>
@@ -17,7 +18,7 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 <br/>
 
 
-**Step 1: Install `fslr` on R in fastx
+**Step 1: Install `fslr` on R in fastx** <br>
     * Within your MATE session, navigate to Applications -> Statistics -> RStudio
     * Within RStudio, navigate to Tools -> Install Packages -> type `fslr` into the prompt and keep `install dependencies` checked
     * As in the reading, type the following in the prompt for setup:
