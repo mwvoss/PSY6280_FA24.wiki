@@ -32,16 +32,15 @@ options(fsl.outputtype = “NIFTI_GZ”)
 ```
 
 
-**Step 2: Create a prerequisite brain mask** <br>
-* Use `bet` to extract the brain from non-brain and save a mask of brain space
-    * Find usage instructions for `bet` by typing `bet` in your terminal
-    * Use the usage to decode what the following commands are doing:
-        * good for most T1w's: `bet sub-XXX.nii.gz sub-XXX_reg/sub-XXX_brain.nii.gz -R -f 0.4 -g 0 -m`
-        * optimised for sub-2801: `bet sub-2801.nii.gz sub-2801_reg/sub-2801_brain.nii.gz -R -f 0.2 -g -.4 -m`    
-    * Inspect the mask in with `fsleyes`:
-    `fsleyes sub-2801.nii.gz sub-2801_reg/sub-2801_brain_mask.nii.gz`
-    * Linear registration with `flirt` takes the skull-stripped image as input, which for sub-2801 as example is the image named `sub-2801_brain.nii.gz`
+**Step 2: Bias correction** <br>
+* Code for running bias correction with fslr: copy the whole chunk into fsl:
+```
+fsl_biascorrect(file="sub-003_T1w.nii.gz",outfile="sub-003_T1w_BiasCorrect",opts="-v")
+```
+* Once completed use `fsleyes` to open both the original and bias corrected and let's observe differences
+* Repeat for sub-004, did they have more/less/same bias?
 </br>
+
 
 
 **Step 3: Understand FLIRT options with the GUI** <br>
