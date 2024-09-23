@@ -43,7 +43,7 @@ fsl_biascorrect(file="sub-003_T1w.nii.gz",outfile="sub-003_T1w_BiasCorrect",opts
 
 
 
-**Step 3: Understand FLIRT options with the GUI** <br>
+**Step 4: Understand FLIRT options with the GUI** <br>
 * Open FSL at the command-line: `fsl &`
 * Click on the `FLIRT linear registration` button
 * Our initial options:
@@ -98,42 +98,3 @@ fsl_biascorrect(file="sub-003_T1w.nii.gz",outfile="sub-003_T1w_BiasCorrect",opts
     * [FLIRT FAQs](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FLIRT/FAQ)
 
 
-**Step 5: Refine with non-linear registration using FNIRT** <br>
-* After an initial affine registration, better local alignment can often be achieved with non-linear registration.
-* Below shows how to run `FNIRT` on the command-line from the `sub-2801_reg` directory:
-
-```
-fnirt --iout=sub-2801_MNI_head --in=../sub-2801.nii.gz \
---aff=sub-2801_brain_MNIaff.mat \
---cout=sub-2801_MNI_warp --iout=sub-2801_MNInonlin \
---jout=sub-2801_MNI_jac \
---ref=MNI152_T1_1mm.nii.gz --refmask=MNI152_T1_1mm_brain_mask_dil.nii.gz \
---warpres=10,10,10
-```
-
-* FNIRT can take some time, when it is finished: 
-    * check your alignment: `fsleyes -std1mm sub-2801_MNInonlin.nii.gz` 
-
-* You can now apply your non-linear warp to your skull-stripped T1 with `applywarp`:
-```
-applywarp -i sub-2801_brain.nii.gz \
--r $FSLDIR/data/standard/MNI152_T1_1mm_brain \
--o sub-2801_MNInonlin.nii.gz \
--w sub-2801_MNI_warp.nii.gz
-```
-
-* Check your alignment and compare to affine: `fsleyes $FSLDIR/data/standard/MNI152_T1_1mm.nii.gz sub-2801_brain_MNIaff.nii.gz sub-2801_MNInonlin.nii.gz` 
-
-* Add your new non-linear result to your list of overlays comparing alignment with FSL's `slicesdir` program:
-`slicesdir -p $FSLDIR/data/standard/MNI152_T1_1mm_brain.nii.gz sub-2801_brain_MNIaff.nii.gz sub-2801_MNInonlin.nii.gz`
-
-<br/>
-<br/>
-
-**`You should now see an overlay for both the affine and non-linear registrations. Take a screenshot of your png file and add it to your lab assignment 04 for question 1.`**
-<br/>
-<br/>
-
-**`Use the steps above with another participant in our mixtape and report your results.`**
-<br/>
-<br/>
