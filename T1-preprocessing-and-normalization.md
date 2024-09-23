@@ -38,63 +38,20 @@ options(fsl.outputtype = “NIFTI_GZ”)
 fsl_biascorrect(file="sub-003_T1w.nii.gz",outfile="sub-003_T1w_BiasCorrect",opts="-v")
 ```
 * Once completed use `fsleyes` to open both the original and bias corrected and let's observe differences
-* Repeat for sub-004, did they have more/less/same bias?
+* On own, repeat for sub-004, did they have more/less/same bias?
 </br>
 
 
 
-**Step 4: Understand FLIRT options with the GUI** <br>
-* Open FSL at the command-line: `fsl &`
-* Click on the `FLIRT linear registration` button
-* Our initial options:
-    * Mode: keep default as 2-stage registration
-    * Reference image: use file browswer to pick the MNI standard of choice
-    * Model/DOF: look at options, relate to lecture, what are the transformations allowed in the 12 parameter model?
-    * Input image: use file-browser to specify our skull-stripped T1 image `sub-2801_brain.nii.gz`
-    * Output: name as follows in the same directory `sub-2801_brain_MNIaff.nii.gz`
-    * Advanced options:
-        * Search: check options, what do we want? 
-        * Cost function: `correlation ratio` is preferred for inter-modal and `normalised correlation` is preferred for intra-modal. 
-        * Interpolation: `trilinear` is good option for affine image registration
-    * Press `Go`
-    </br>
-
-* You should now see everything we specified in the terminal. Often when learning a new tool or trying different options, it can be helpful to use the GUI and then document your iterations with the code reference. Then when you have a good solution for your data, you can use scripting to automate the process for speed and reproducibility. For example, below is how you would run the steps we selected on the command-line. The backward slash allows you to continue the command in a new line, which can help with seeing what options are specified for each argument. </br>
-
-    ```
-    flirt -in ~/fmriLab/T1w_image-mixtape_proc-defaced/sub-2801_reg/sub-2801_brain.nii.gz \
-    -ref $FSLDIR/data/standard/MNI152_T1_1mm_brain \
-    -out ~/fmriLab/T1w_image-mixtape_proc-defaced/sub-2801_reg/sub-2801_brain_MNIaff.nii.gz \
-    -omat ~/fmriLab/T1w_image-mixtape_proc-defaced/sub-2801_reg/sub-2801_brain_MNIaff.mat \
-    -bins 256 \
-    -cost normcorr \
-    -searchrx -90 90 -searchry -90 90 -searchrz -90 90 \
-    -dof 12  \
-    -interp trilinear
-    ```
-
-</br>
-
-* What does `omat` refer to?
-    * This is the affine transformation matrix summarizing the transform from native to standard space that was just completed.
-    * View in the terminal by typing: `cat sub-2801_brain_MNIaff.mat`
-    * This is your `recipe` for moving in reverse from MNI to T1 native space, or for applying this same transform to another image. This affine transform can also form as the starting point for non-linear registration with FNIRT.</br>
+**Step 3: Brain extraction with Bias Correction + BET** <br>
+* Code for running brain extraction and bias correction as described in the paper:
+```
+fslbet(infile = “sub-003_T1w”,outfile = “sub-003_T1w_T1_FSL_BiasCorrect_Brain”,opts = “-B -f 0.1 -v”, # from Popescu et al.betcmd = “bet”,intern = FALSE)
+```
+* Once completed we will use `fsleyes` to open both the original and bias corrected and let's observe differences
+* Walk through parameters of `bet` to refine results
 
 
-**Step 4: Check output in FSLeyes and contour overlays** <br>
-* Open our registered T1 with our MNI template:
-    * `fsleyes -std1mm sub-2801_brain_MNIaff.nii.gz`
-    * Start at the origin for world coordinates: 0,0,0
-        * Turn cross-hairs on
-        * Use opacity control to flicker between images and check alignment
-        * Move through landmarks of CSF/white matter/gray matter edges from center out to gyri in each lobe. 
-        * How is alignment overall? Problem areas?
-    * For more static documentation of alignment, use FSL's `slicesdir` program to create a png file of axial slices showing your spatially normalized T1 image with the MNI template as a red contour overlay:
-`slicesdir -p $FSLDIR/data/standard/MNI152_T1_1mm_brain.nii.gz sub-2801_brain_MNIaff.nii.gz`
-        * View the .png file of the overlay in the `slicesdir` directory
-        * View a list of overlays in the `index.html` folder
 
-* What if you think it could be better?
-    * [FLIRT FAQs](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FLIRT/FAQ)
 
 
