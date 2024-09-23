@@ -3,6 +3,8 @@
 </br>
 The goal of this lab is to learn the basic steps of T1 image preprocessing including bias correction and brain extraction, and learn how to interact with T1 images via fsleyes to examine the output of these steps.
 </br>
+</br>
+
 
 **Access FastX** through the remote login: <br>
 https://fastx.divms.uiowa.edu:3443/  <br/>
