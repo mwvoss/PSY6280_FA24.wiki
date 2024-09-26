@@ -61,7 +61,12 @@ flirt.omat = "sub-003_T1w_T1_FSL_BiasCorrect_Brain_affine_toMNI.mat",
 flirt.outfile = "sub-003_T1w_T1_FSL_BiasCorrect_Brain_affine_toMNI",
 outfile = "sub-003_T1w_T1_FSL_BiasCorrect_Brain_toMNI")
 ```
-
+* Once completed we will use `fsleyes` to open original brain extracted T1, affine transformed, and non-linear transformed image
+* Understand how to compare alignment by picking benchmarks and toggling between images
+* Compare and contrast the affine and non-linear and understand their differences 
+* The goal of spatial normalization is to transform sub-003 and sub-004 into a common space that is a population average brain, or the shape of an average brain. If we succeed, this means the anatomy for these two participants now directly overlaps. How could we check that in fsleyes?  
+<br/>
+<br/>
 
 
 
