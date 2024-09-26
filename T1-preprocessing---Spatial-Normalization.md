@@ -1,7 +1,7 @@
 **T1 preprocessing**
 
 </br>
-The goal of this lab is to learn the basic steps of T1 image preprocessing including bias correction and brain extraction, and learn how to interact with T1 images via fsleyes to examine the output of these steps. <br/>
+The goals of this lab are to learn (1) the basic steps of T1 image preprocessing including bias correction and brain extraction, (2) learn how to interact with T1 images via fsleyes to examine the output of bet, and (3) practice running spatial normalization to the MNI template and use fsleyes to examine output. We will complete these steps as described in Muschelli et al., 2015 using fslr. <br/>
 </br>
 <br/>
 
@@ -52,7 +52,15 @@ fslbet(infile="sub-003_T1w",outfile="sub-003_T1w_T1_FSL_BiasCorrect_Brain",opts 
 <br/>
 
 
-
+**Step 3: Spatial normalization of brain extracted T1 image to MNI template** <br>
+* Code for running spatial normalization as described in the paper:
+```
+fnirt_with_affine(infile = "sub-003_T1w_T1_FSL_BiasCorrect_Brain",
+reffile = file.path(fsldir(), "data", "standard","MNI152_T1_1mm_brain"),
+flirt.omat = "sub-003_T1w_T1_FSL_BiasCorrect_Brain_affine_toMNI.mat",
+flirt.outfile = "sub-003_T1w_T1_FSL_BiasCorrect_Brain_affine_toMNI",
+outfile = "sub-003_T1w_T1_FSL_BiasCorrect_Brain_toMNI")
+```
 
 
 
