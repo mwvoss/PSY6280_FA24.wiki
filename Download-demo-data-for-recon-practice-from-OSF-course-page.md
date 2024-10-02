@@ -37,7 +37,7 @@ Exercise 3: How can we modify the call so that we get a "bids sidecar" .json fil
 `dcm2niix -b y -o ~/fmrilab/ReconDemo/anat_T1w DICOM/files`
 
 Exercise 4: How can we name our filename is output as protocol_participantID
-`cm2niix -z y -b y -f %p_%i -o ~/fmrilab/ReconDemo/anat_T1w DICOM/files`
+`dcm2niix -z y -b y -f %p_%i -o ~/fmrilab/ReconDemo/anat_T1w DICOM/files`
 
 Exercise 5: View the nifti image with fsleyes. Use the terminal to change directories to where the image is and type `fsleyes VOSS_CLASS_20231017.nii.gz`. You should see a T1 weighted anatomical image!
 
