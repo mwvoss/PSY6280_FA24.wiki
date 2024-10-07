@@ -16,7 +16,7 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 *  Open the terminal
 *  Change directories from your home directory to `fmrilab` with the command: `cd fmrilab`
 *  Copy the following commands into the terminal to run these one at a time. Each command should finish before starting a new command. in exactly the order as shown:
-<br>
+
 1. `wget -O CNL.tar.gz https://osf.io/nem3r/download`
 2. `tar -xvf CNL.tar.gz`
 3. `wget -O CNL2.tar.gz https://osf.io/8hbjt/download`
