@@ -8,6 +8,8 @@ Welcome to the PSY6280_FA24 wiki!
 # Access data: 
 * Demo for using xnat_downloader ([link](https://github.com/mwvoss/PSY6280_FA24/wiki/Demo-for-xnat-downloader))
 * Reconstruction demo and practice ([link](https://github.com/mwvoss/PSY6280_FA24/wiki/Download-demo-data-for-recon-practice-from-OSF-course-page))
+* Flanker data bids ([link](XX))
+* Flanker data derivatives fmriprep ([link](https://github.com/mwvoss/PSY6280_FA24/wiki/Download-flanker-data-derivatives-fmriprep))
 
 
 # Preprocessing: 
