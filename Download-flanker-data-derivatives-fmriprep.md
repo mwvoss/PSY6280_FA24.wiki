@@ -24,5 +24,5 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 5. `mv CNL2/CNL_ClassWorksheet.xlsx CNL/CNL_ClassWorksheet.xlsx; CNL2/sub-002 CNL/sub-002; mv CNL2/sub-002.html CNL/sub-002.html; mv CNL2/sub-003 CNL/sub-003; mv CNL2/sub-003.html CNL/sub-003.html; mv CNL2/sub-004 CNL/sub-004; mv CNL2/sub-004.html CNL/sub-004.html; mv CNL2/sub-005 CNL/sub-005; mv CNL2/sub-005.html CNL/sub-005.html`
 <br/>
 
-You should end with a folder named CNL that has data from all participants, 
+You should end with a folder named CNL that has data from all participants.
 <br/>
