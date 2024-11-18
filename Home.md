@@ -10,7 +10,7 @@ Welcome to the PSY6280_FA24 wiki!
 * Reconstruction demo and practice ([link](https://github.com/mwvoss/PSY6280_FA24/wiki/Download-demo-data-for-recon-practice-from-OSF-course-page))
 * Flanker data bids ([link](XX))
 * Flanker data derivatives fmriprep ([link](https://github.com/mwvoss/PSY6280_FA24/wiki/Download-flanker-data-derivatives-fmriprep))
-
+* XCP-D derivatives ([link](https://github.com/mwvoss/PSY6280_FA24/wiki/Download-xcp%E2%80%90d-derivatives))
 
 # Preprocessing: 
 * T1 processing and practice with spatial normalization ([link](https://github.com/mwvoss/PSY6280_FA24/wiki/T1-preprocessing---Spatial-Normalization))
