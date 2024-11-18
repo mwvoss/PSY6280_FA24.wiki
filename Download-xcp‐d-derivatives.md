@@ -24,5 +24,5 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 
 <br/>
 
-You should end with two folders named `xcp_d_v0` and `xcp_d_v0_aroma`.
+You should end with two folders named `xcp_d_v0` and `xcp_d_v0_aroma`. Let's explore their contents to understand the output of the xcp-d pipeline.
 <br/>
