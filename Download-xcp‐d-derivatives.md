@@ -19,10 +19,8 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 
 1. `wget -O xcpd.tar.gz https://osf.io/bawsg/download/`
 2. `tar -zxvf xcpd.tar.gz`
-3. `wget -O xcpd_aroma.tar.gz https://osf.io/w52e6/download/`
-4. `tar -zxvf xcpd_aroma.tar.gz`
 
 <br/>
 
-You should end with two folders named `xcp_d_v0` and `xcp_d_v0_aroma`. Let's explore their contents to understand the output of the xcp-d pipeline.
+You should end with a folder named `xcp_d_v0`. Let's explore its contents to understand the output of the xcp-d pipeline.
 <br/>
