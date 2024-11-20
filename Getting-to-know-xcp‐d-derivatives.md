@@ -28,7 +28,8 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 
 <br/>
 **Step 3. Use AFNI to make a seed-to-voxel correlation map**: <br/>
-* change directories to your seedFC folder: 
+*  Change directories to your seedFC folder: 
 `cd ~/fmrilab/xcp_d_v0/seedFC/`
-* Run this command to make a seed-voxel map with AFNI:
+
+*  Run this command to make a seed-voxel map with AFNI: <br/>
 `3dTcorr1D -prefix sub-004_LH-Vis-5_corrmap_zr.nii.gz -Fisher ../xcp_d/sub-004/func/sub-004_task-rest_space-MNI152NLin2009cAsym_desc-denoisedSmoothed_bold.nii.gz sub-004_seed_ts_LH_Vis_5.txt`
