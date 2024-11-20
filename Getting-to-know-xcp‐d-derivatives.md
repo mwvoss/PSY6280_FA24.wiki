@@ -6,7 +6,7 @@ Below are instructions to (1) download an R notebook that will walk through step
 <br/>
 
 
-
+<br/>
 **Access FastX** through the remote login: <br>
 https://fastx.divms.uiowa.edu:3443/  <br/>
 <br/>
