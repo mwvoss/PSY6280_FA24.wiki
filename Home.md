@@ -12,7 +12,7 @@ Welcome to the PSY6280_FA24 wiki!
 * Flanker data derivatives fmriprep ([link](https://github.com/mwvoss/PSY6280_FA24/wiki/Download-flanker-data-derivatives-fmriprep))
 * XCP-D derivatives ([link](https://github.com/mwvoss/PSY6280_FA24/wiki/Download-xcp%E2%80%90d-derivatives))
 
-# Preprocessing: 
+# Processing: 
 * T1 processing and practice with spatial normalization ([link](https://github.com/mwvoss/PSY6280_FA24/wiki/T1-preprocessing---Spatial-Normalization))
 * Getting to know xcp-d derivatives ([link](https://github.com/mwvoss/PSY6280_FA24/wiki/Getting-to-know-xcp%E2%80%90d-derivatives))
 <br>
