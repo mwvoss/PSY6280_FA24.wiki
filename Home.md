@@ -14,5 +14,5 @@ Welcome to the PSY6280_FA24 wiki!
 
 # Preprocessing: 
 * T1 processing and practice with spatial normalization ([link](https://github.com/mwvoss/PSY6280_FA24/wiki/T1-preprocessing---Spatial-Normalization))
-
+* Getting to know xcp-d derivatives ([link](https://github.com/mwvoss/PSY6280_FA24/wiki/Getting-to-know-xcp%E2%80%90d-derivatives))
 <br>
