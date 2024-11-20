@@ -1,12 +1,10 @@
 **Getting to know xcp-d derivatives**
 
 </br>
-Below are instructions to (1) download an R notebook that will walk through steps for plotting xcp-d derivatives, and (2) use AFNI to make a seed-to-voxel correlation map that we will explore with `fsleyes`. 
-</br>
+Below are instructions to (1) download an R notebook that will walk through steps for plotting xcp-d derivatives, and (2) use AFNI to make a seed-to-voxel correlation map that we will explore with `fsleyes`. </br>
 <br/>
 
 
-</br>
 **Access FastX** through the remote login: <br>
 https://fastx.divms.uiowa.edu:3443/  <br/>
 <br/>
